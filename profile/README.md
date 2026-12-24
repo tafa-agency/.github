@@ -24,3 +24,6 @@
 - [Clutch.co](https://clutch.co/profile/tafa-agency)
 - [GoodFirms](https://www.goodfirms.co/company/tafa-agency)
 - [LinkedIn](https://www.linkedin.com/in/tafa-agency-442448458/)
+
+
+- **Facebook:** [TAFA Agency Official Page](https://www.facebook.com/profile.php?id=61596992991347)
